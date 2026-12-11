@@ -1,0 +1,4 @@
+"0","#| label: auc"
+"0","#| echo: false"
+"0",""
+"0","auc1 <- performance(roc_pred, measure = ""auc"")@y.values[[1]]"

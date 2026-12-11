@@ -1,0 +1,5 @@
+"0","#| label: pearson corr matrix"
+"0","#| echo: false"
+"0","preds   <- c(binary_vars, ""PCTBACHMOR"", ""MEDHHINC"")"
+"0","cor_mat <- round(cor(df[, preds], method = ""pearson""), 2)"
+"0","kable(cor_mat, caption = ""Table 3. Pairwise Pearson correlations among predictors"")"

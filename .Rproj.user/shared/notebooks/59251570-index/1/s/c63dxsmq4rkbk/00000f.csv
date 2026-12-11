@@ -1,0 +1,8 @@
+"0","#| label: tabulation of the DV"
+"0","#| echo: false"
+"0","tab <- table(df$DRINKING_D)"
+"0","kable(data.frame(DRINKING_D = names(tab),"
+"0","                 Crashes    = as.integer(tab),"
+"0","                 `Share (%)` = round(100 * as.numeric(prop.table(tab)), 1),"
+"0","                 check.names = FALSE),"
+"0","      caption = ""Distribution of DRINKING_D"")"

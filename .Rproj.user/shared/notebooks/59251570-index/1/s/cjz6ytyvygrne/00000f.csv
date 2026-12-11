@@ -1,0 +1,8 @@
+"0","#| label: roc curve"
+"0","#| echo: false"
+"0","#| fig-cap: ""Figure 1. ROC curve for Model 1"""
+"0",""
+"0","roc_pred <- prediction(fit1, df$DRINKING_D)"
+"0","roc_perf <- performance(roc_pred, measure = ""tpr"", x.measure = ""fpr"")"
+"0",""
+"0","plot(roc_perf, main = ""ROC Curve, Model 1"")"

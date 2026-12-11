@@ -1,0 +1,6 @@
+"0","#| label: aic comparison"
+"0","#| echo: false"
+"0",""
+"0","aic_tab <- AIC(mylogit1, mylogit2)"
+"0","rownames(aic_tab) <- c(""Model 1 (all predictors)"", ""Model 2 (binary only)"")"
+"0","kable(aic_tab, digits = 2, caption = ""Table 8. AIC comparison"")"
