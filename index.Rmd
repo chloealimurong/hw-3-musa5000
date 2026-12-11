@@ -1,4 +1,6 @@
 ---
+title: "The Application of Logistic Regression to Examine the Predictors of Car Crashes
+Caused by Alcohol"
 author: Chloe Alimurong, Sophia Meyers & Evelyn Zhong
 date: November 16, 2026
 output: rmdformats::readthedown
